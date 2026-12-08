@@ -24,6 +24,6 @@ Operate autonomously within the user's approved scope; do not add needless appro
 
 ## Validation and delivery
 
-- For Bash changes, run `bash -n smtty smtty-installer smtty-update` and relevant `tests/test-*.sh` checks when available; run ShellCheck when available. Do not imply CI covers a real DRM/Gamescope/Steam launch.
+- For Bash changes, run `bash tests/validate.sh` from a clone. This is the shared validation entrypoint for local contributors and active CI. Keep test code and this entrypoint portable and public; keep private workflow configuration out of public exports. Do not imply CI covers a real DRM/Gamescope/Steam launch.
 - Confirm the current latest release, its existing tag format, `main` HEAD, and the exact intended release contents before publishing. Do not assume a new semantic version scheme from other repositories.
 - Preserve per-user settings and avoid deleting user profiles or changing persistent state outside the explicit task.

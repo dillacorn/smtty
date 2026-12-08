@@ -100,6 +100,16 @@ https://www.youtube.com/watch?v=r8dZZAY5GDE
 
 #### Learn about what I did in [Hyprland](https://github.com/hyprwm/Hyprland) before using smtty+gamescope -> [Steam_Launch_Options_Wayland_Hyprland](https://github.com/dillacorn/awtarchy/blob/main/extra_notes/Steam_Launch_Options_Wayland_Hyprland.md)
 
+## Development checks
+
+Run the same portable regression checks used by active CI from a repository clone on Linux. Requires Bash, Git, ShellCheck and standard Linux command-line utilities.
+
+```bash
+bash tests/validate.sh
+```
+
+These checks do not require a live Steam or Gamescope session. They do not replace hardware/runtime testing. Public source retains the test suite; CI orchestration is maintained separately.
+
 ## License
 This project is licensed under the [MIT License](https://github.com/dillacorn/smtty/blob/main/LICENSE).
 
